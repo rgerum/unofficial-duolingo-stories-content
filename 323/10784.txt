@@ -1,175 +1,316 @@
 [DATA]
-fromLanguageName=I Have No Reception
-icon=d72ea91e3c190e09f1659bad7070c54d56364893
-set=52|2
+fromLanguageName=¿Dónde están los remos?
+icon=bbbf59720476669932c111e1a738c86b6d678fbe
+set=52|3
 
 [HEADER]
-> No~tengo  señal    
-~ I~have~no reception
+> ¿Maypitaq remokuna kachkanku?
+~ dónde los~remos están
 
 [LINE]
-> Eddy está en el~apartamento~de~Óscar. Ellos están~viendo un partido~de~fútbol en la~televisión.
-~ Eddy is   at Óscar's~apartment        they  are~watching a  soccer~game       on TV            
+> Lucywan Linqa quchapi juk p'unchayta pasachkanku.
+~ Lucy y~Lin en~el~lago un día están~pasando
 
 [LINE]
-Speaker414: ¡Sí!  ¡Vamos, equipo!
-~            yes   go     team   
+> Paykunaqa juk boteta alquilayta akllarqanku.
+~ ellas un bote alquilar decidieron
 
 [LINE]
-Speaker414: ¿Viste       ese  gol? 
-~            did~you~see that goal 
+Speaker508: Kayqa ancha gustawan.
+~ esto me~encanta
+
+[LINE]
+Speaker509: Mmm… Ñuqaqa kikinta mana niyta atinichu.
+~ mmm yo lo~mismo decir no~puedo
 
 [SELECT_PHRASE]
-> Select the missing phrase
-Speaker592: No, Eddy… [Me~dijiste~que~venías]           dos minutos a  ver      cómo iba~el~partido.    
-~           no  Eddy   you~told~me~you~were~coming~for  two minutes to (to)~see how  the~game~was~going 
-- Me dijiste que tenía
-- Les dijiste que venías
-+ Me dijiste que venías
+> Selecciona la frase que falta
+Speaker508: ¿Qamqa [boteta~alquilayta] mana munarqankichu?
+~ tú alquilar el~bote no querías
+- coyoteta alquilayta
++ boteta alquilayta
+- boteta jap'iyta
 
 [LINE]
-Speaker592: Ya~pasó~una~hora           y   tú  sigues    aquí.
-~           an~hour~has~already~passed and you are~still here 
-
-[LINE]
-Speaker414: Lo~sé,  debes    estar   muy  contento, ¿no?   
-~           I~know  you~must (to)~be very happy      right 
-
-[LINE]
-Speaker592: Eddy, estoy muy  cansado.
-~           Eddy  I~am  very tired   
+Speaker509: Mana, ñuqa waylluyta munarqani.
+~ no yo nadar quería
 
 [ARRANGE]
-> Tap what you hear
-Speaker414: [(Un~poco~de) (pizza) (te~despertará).]   
-~             some         pizza   will~wake~you~up   
+> Toca lo que escuchas
+Speaker508: [(Ichaqa) (kaypi) (quchapi) (kayqa) (ancha~sumaqmi).]
+~ pero estar~aquí en~el~lago es muy~agradable
 
 [LINE]
-Speaker592: No, es   demasiado tarde para        comer    pizza.
-~           no  it's too       late  in~order~to (to)~eat pizza 
+Speaker509: Arí, chiqaqmi.
+~ sí tienes razón
 
 [LINE]
-Speaker414: ¡Claro~que~no!  Conozco una pizzería~buenísima   que  está abierta hasta tarde.
-~            of~course~not  I~know  a   very~good~pizza~shop that is   open    until late  
+Speaker508: Tarde sumaqpaq tukuy imayuq kanchik: sumaq rikuy, hanaq pachapi inti, juk botella vino, queso…
+~ para una tarde perfecta todo tenemos una hermosa vista el sol en el cielo una botella de vino queso
 
-[LINE]
-> Eddy saca~su~celular~del            bolsillo.
-~ Eddy gets~his~cell~phone~out~of~the pocket   
-
-[LINE]
-Speaker414: Mmm… no~tengo     señal.     ¿Tu   celular    tiene señal?    
-~           hmm  I~don't~have reception   your cell~phone has   reception 
-
-[MULTIPLE_CHOICE]
-> Si un teléfono no~tiene     señal…    
-~ if a  phone    doesn't~have reception 
-- …las~llamadas se~escuchan~muy~bien.
-~  calls        are~very~clear       
-- …puedes  llamar    a~quien~quieras. 
-~  you~can (to)~call whoever~you~want 
-+ …no~puedes hacer     llamadas ni  enviar    mensajes.
-~  you~can't (to)~make calls    nor (to)~send messages 
-
-[LINE]
-> Óscar mira     su  celular.    Tiene  excelente señal.    
-~ Óscar looks~at his cell~phone  he~has excellent reception 
-
-[LINE]
-Speaker592: No, lo~siento.
-~           no  I'm~sorry 
-
-[LINE]
-Speaker592: Pero cerca~de la  puerta, la~señal  es muy  buena.
-~           but  near     the door    reception is very good  
+[POINT_TO_PHRASE]
+> Selecciona la opción que significa "remos".
+Speaker508: ¡(Suyay)! ¿(Maypitaq) (kachkanku) (+remokuna)?
+~ espera dónde están los remos
 
 [CONTINUATION]
-> ¿Qué~sigue?      
-~  what~comes~next 
-> Eddy camina hacia [la  puerta].
-~ Eddy walks  to     the door    
-- la  pizza
-~ the pizza
-- un partido
-~ a  game   
-+ la  puerta
-~ the door  
+> ¿Qué sigue?
+~ qué sigue
+Speaker509: Ups… Yuyani [quchaman] urmachirqani.
+~ ups creo que se me cayeron en el lago
+- sumaq rikuypi
+~ en la hermosa vista
++ quchaman
+~ en el lago
+- kay botepi
+~ en este bote
 
 [LINE]
-Speaker414: Todavía~no~tengo   señal.    
-~           I~still~don't~have reception 
+Speaker508: ¿Munayniykichu ruwarqanki? ¡Remokuna mana kaptinqa kuyuyta mana atisun!
+~ lo hiciste a propósito no podemos movernos sin los remos
+
+[MULTIPLE_CHOICE]
+> ¿Entendiste eso? Lin está preguntando si…
+~ entendiste eso Lin está preguntando si
++ …Lucyqa remokunata yuyaywan urmachirqan.
+~ Lucy dejó caer los remos de manera intencional
+- …Lucyqa remokunata challwaman urmachirqan.
+~ Lucy dejó caer los remos sobre un pez
+- …Lucyqa remokunata pintarqa.
+~ Lucy pintó los remos
 
 [LINE]
-Speaker592: ¿Y   si      sales~por    la  puerta? Eso  funciona a~veces.  
-~            and what~if you~walk~out the door    that works    sometimes 
-
-[SELECT_PHRASE]
-> Select the missing phrase
-Speaker414: ¿[En~el~pasillo]  hay      buena señal?    
-~             in~the~hallway  is~there good  reception 
-+ En el pasillo
-- En el castillo
-- Él es paciente
-
-[LINE]
-Speaker592: Sí,  ¡buenísima!
-~           yes   very~good 
+Speaker509: Chayqa mana sasachu.
+~ eso no es un problema
 
 [ARRANGE]
-> Tap what you hear
-> [(Eddy) (abre)  (la~puerta) (y~sale~del)     (apartamento).]
-~   Eddy   opens   the~door    and~leaves~the   apartment     
+> Toca lo que escuchas
+> [(Lucy) (iskay~traje~de~bañokunata) (bolsantamanta) (hurqun).]
+~ Lucy saca dos trajes~de~baño de su~bolsa
 
 [LINE]
-Speaker414: ¡Ah, sí!  La  señal     es excelente aquí en el  pasillo.
-~            oh  yes  the reception is excellent here in the hallway 
+Speaker509: ¡Imaraykuchus traje~de~bañoykuna kapuwanchik!
+~ porque nuestros trajes~de~baño tenemos
 
 [LINE]
-> Óscar corre, entra~a su  casa  y   cierra~la~puerta~con~llave.
-~ Óscar runs   enters  his house and locks~the~door             
-
-[LINE]
-Speaker592: Ahhh… ¡Finalmente se~fue!    
-~           ohhh   finally    he~is~gone 
+Speaker508: ¡Qamqa tukuy kayta wakichirqanki!
+~ tú planeaste todo esto
 
 [CONTINUATION]
-> ¿Qué~sigue?      
-~  what~comes~next 
-> El~teléfono~de~Óscar [suena].
-~ Óscar's~phone         rings  
-- pide   una pizza
-~ orders a   pizza
-- tiene las llaves
-~ has   the keys  
-+ suena
-~ rings
+> ¿Qué sigue?
+~ qué sigue
+Speaker509: Ñuqaqa waylluyta munasqayta [niykirqayki].
+~ te dije que quería nadar
++ niykirqayki
+~ te dije
+- ritayta
+~ jugar en la nieve
+- pastel mikhuyta
+~ comer un~poco~de pastel
 
 [LINE]
-> Óscar responde. Es   Eddy llamándolo  desde el  pasillo.
-~ Óscar answers   it's Eddy calling~him from  the hallway 
+Speaker509: Bote ukupi purirqayku, qam munasqaykimanjina.
+~ dimos un paseo en bote como tú querías
 
 [LINE]
-Speaker414: ¿Óscar? Tu   puerta está~cerrada~con~llave. ¿Me~puedes~abrir,        por~favor?
-~            Óscar  your door   is~locked                can~you~open~it~for~me  please    
-
-[LINE]
-Speaker592: ¿Qué  dijiste?     Lo~siento, pero la  señal     es muy  mala.
-~            what did~you~say  I'm~sorry  but  the reception is very bad  
+Speaker509: Kunanqa wayllusun, ¡ñuqaq munasqaymanjina!
+~ y ahora vamos a nadar como yo quería
 
 [MULTIPLE_CHOICE]
-> ¿Por~qué Óscar cerró~la~puerta~con~llave?
-~  why     Óscar locked~the~door           
-- Él quiere comerse toda   la~pizza~de~Eddy.
-~ he wants  to~eat  all~of Eddy's~pizza     
-+ Él no~quiere~que Eddy entre      otra~vez.
-~ he doesn't~want  Eddy to~come~in again    
-- Su  equipo~favorito perdió.
-~ his favorite~team   lost   
+> ¿Imaraykutaq Lucyqa remokunata quchaman urmachirqan?
+~ por qué Lucy dejó caer los remos en el lago
++ Payqa quchapi waylluyta munarqa.
+~ ella quería nadar en el lago
+- Payqa yakupi rik usqan challwamanta mancharikurqa.
+~ ella tenía miedo de un pez que vio en el agua
+- Payqa wak botepi juk runata qhawachkarqa.
+~ ella estaba mirando a un hombre en otro bote
 
 [MATCH]
-> Tap the pairs
-- señal <> reception
-- mira <> looks at
-- Tu <> your
-- hacia <> to
-- buenísima <> very good
+> Toca los pares
+- niy <> decir
+- Niykirqayki <> te dije
+- chiqaqmi <> tienes razón
+- mana <> sin
+- munarqa <> quería
 
+[DATA]
+fromLanguageName=El aniversario perfecto
+icon=8103bcc2bd34c0b59a2105674893f50dc6d6b1e2
+set=52|4
+
+[HEADER]
+> Sumaq aniversario
+~ perfecto aniversario
+
+[LINE]
+> Vikramqa joyería wasiman yaykun.
+~ Vikram a una joyería entra
+
+[LINE]
+Speaker823: Allin p'unchay, ¿imata yanapaykiman?
+~ buenos días en qué puedo ayudarle
+
+[LINE]
+Speaker593: ¡Hola! Juk ancha especial imawan yanapayta necesitani.
+~ hola algo muy especial con ayuda necesito
+
+[LINE]
+Speaker593: Kunanlla iskay horasta manejaspa kay llaqtaman chayamurqani. Iskay chunka watayuq ñawpaqta kaypi warmiyta riqsirqani.
+~ acabo de manejar dos horas para llegar hasta esta ciudad conocí a mi esposa aquí hace veinte años
+
+[SELECT_PHRASE]
+> Selecciona la frase que falta
+Speaker823: ¡Guau! Iskay chunka wataqa [ancha~unay~tiempomi]!
+~ guau veinte años es mucho tiempo
++ ancha unay tiempomi
+- ancha achkha allpami
+- ñuqa tiempopi maqanakuni
+
+[LINE]
+Speaker593: Arí, yachani… Sumaq aniversario wakichichkani.
+~ sí lo sé estoy planeando el aniversario perfecto
+
+[LINE]
+Speaker823: ¡Sumaqmi! ¡Allin cheqaspim kachkanki!
+~ genial vino al lugar correcto
+
+[MULTIPLE_CHOICE]
+> Kay runaqa Vikramta yanapayta munan…
+~ el hombre quiere ayudar a Vikram
++ …warminpaq imatapis qhat uspa.
+~ vendiéndole algo para su esposa
+- …Vikramwan románticas peliculakuna qhawaspa.
+~ viendo películas románticas con Vikram
+- …Vikramwan warm inwan cenata wakichispa.
+~ preparando la cena para Vikram y su esposa
+
+[LINE]
+Speaker593: ¡Pachi! Mask'achkani…
+~ gracias estoy buscando
+
+[ARRANGE]
+> Toca lo que escuchas
+Speaker823: [(Ñuqa) (yachani) (imaynatataq) (mask'achkanki).]
+~ yo sé exactamente qué estás buscando
+
+[LINE]
+Speaker593: ¿Chiqaqpuni?
+~ en serio
+
+[LINE]
+Speaker823: Arí, qullqi collarniyta necesitanki.
+~ sí necesitas un collar de plata
+
+[LINE]
+Speaker823: Warmiykiwan killa k'anchaypa uran puriyta atinki, chaymanta collarta quy. Chayqa ancha romántico kanman.
+~ puedes ir a pasear con tu esposa bajo la luz de la luna y luego darle el collar eso sería muy romántico
+
+[LINE]
+Speaker593: Walliq, ñuqa mana…
+~ bueno yo no
+
+[LINE]
+Speaker823: Chiqaqmi, sumaq aniversario kanan tiyan. Yuyani quri collarqa aswan allin kanman.
+~ tienes razón debe ser el aniversario perfecto creo que un collar de oro sería mucho mejor
+
+[LINE]
+Speaker593: Mana, mana…
+~ no no
+
+[LINE]
+Speaker823: Aretekuna munankichu? Kay sumaq diamante aretekuna kapuwan.
+~ unos aretes quieres tengo estos hermosos aretes de diamantes
+
+[MULTIPLE_CHOICE]
+> ¿Imaraykutaq runaqa diamante aretekuna allin regalo kanman nispa yuyan?
+~ por qué el hombre cree que unos aretes de diamantes serían un buen regalo
+- Apaytaqa facilmi.
+~ fáciles de llevar son
++ Ancha chaninniyuqmi, sumaqmi.
+~ muy caros y hermosos son
+- Vikramqa warminta diamantekuna ancha gustasqanta ni rqa.
+~ Vikram dijo que a su esposa le encantan los diamantes
+
+[LINE]
+Speaker593: ¿Diamante aretekunachu? Ñuqaykuqa regalo aniversarioykupi pichqa dólarmanta aswan achkhata mana jayk'aq gastaykuchu.
+~ aretes de diamantes nosotros nunca gastamos más de cinco dólares en nuestros regalos de aniversario
+
+[LINE]
+Speaker823: ¿Imata?
+~ qué
+
+[LINE]
+Speaker593: Ñuqaykuqa munanakuyku, chayqa junt'ay. Chaninniyuq regalokunaqa mana importantechu.
+~ nosotros nos amamos y eso es suficiente los regalos caros no son importantes
+
+[CONTINUATION]
+> ¿Qué sigue?
+~ qué sigue
+Speaker823: Chayqa, ¿imaraykutaq [kay~joyería~wasiman] jamurqanki?
+~ y entonces por qué viniste a esta joyería
+- juk supermercado wasiman
+~ a un supermercado
++ kay joyería wasiman
+~ a esta joyería
+- botepi
+~ en bote
+
+[POINT_TO_PHRASE]
+> Selecciona la opción que significa "servilleta".
+> (Vikram) (juk) (+servilletata) (bolsillonmanta) (hurqun).
+~ Vikram saca una servilleta de su bolsillo
+
+[LINE]
+> Servilletaqa juk café wasimanta.
+~ la servilleta es de un café
+
+[LINE]
+Speaker593: ¿Kay cafi maypi kasqanta yachankichu? Internetpi direcciónta tariyta mana atinichu, chaypi sándwich rantinay tiyan aniversarioypaq.
+~ sabes dónde está este café no encuentro la dirección en internet y tengo que comprar un sándwich ahí para el aniversario
+
+[LINE]
+Speaker823: ¿Juk sándwichchu? Chayqa mana ancha románticochu.
+~ un sándwich eso no es muy romántico
+
+[LINE]
+Speaker593: Ñuqawan warmiywan chaypi juk sándwichta rakirqayku ñawpaq citaykupi.
+~ mi esposa y yo compartimos un sándwich ahí en nuestra primera cita
+
+[LINE]
+Speaker823: ¿Iskay chunka watayuq ñawpaqmantachu kikillantaraq servilleta?
+~ es la misma servilleta de hace veinte años
+
+[CONTINUATION]
+> ¿Qué sigue?
+~ qué sigue
+Speaker593: Arí, warmiyta munakurqani [chay~p'unchaymanta~pacha].
+~ sí he amado a mi esposa desde ese día
++ chay p'unchaymanta pacha
+~ desde ese día
+- divorcionakusqaykumanta pacha
+~ desde que nos divorciamos
+- chaninniyuq regalokuna rantisqaykumanta pacha
+~ desde que compramos regalos caros
+
+[LINE]
+Speaker823: Walliq, chayqa chiqaqtapuni ancha romántico.
+~ bueno eso sí es muy romántico
+
+[MULTIPLE_CHOICE]
+> Vikramqa juk café mask'achkarqa, imaraykuchus…
+~ Vikram estaba buscando un café porque
+- …chaypi llamk'ayta munarqa.
+~ él quería trabajar ahí
++ …paywan warminwan ñawpaq citankuta chaypi ruwarqanku.
+~ su esposa y él tuvieron su primera cita ahí
+- …ancha yarqasqa karqa.
+~ él tenía mucha hambre
+
+[MATCH]
+> Toca los pares
+- collar <> collar
+- Necesitani <> necesito
+- kachkan <> es
+- Munankichu <> quiere
+- manta <> de
